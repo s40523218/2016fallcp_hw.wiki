@@ -1,6 +1,6 @@
 Welcome to the 2016fallcp_hw wiki!
 
-W1,W2
+W1~w6
 
 自學能力 - 自學能力是指一個人獨立學習的能力, 也是一個人獲取知識的能力. 它是一個人多種智力因素的結合和多種心理機制參與的綜合性能力. 自學能力也是衡量一個人可持續發展能力的重要要素
 
@@ -11,3 +11,5 @@ W1,W2
 自學能力 + 程式能力 + 想像能力 = 創造力
 
 計算機程式語言 - 學習順序: Python3 -> Javascript -> C/C++ -> Java -> *
+
+課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
