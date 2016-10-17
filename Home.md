@@ -12,4 +12,3 @@ W1~w6
 
 計算機程式語言 - 學習順序: Python3 -> Javascript -> C/C++ -> Java -> *
 
-課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
