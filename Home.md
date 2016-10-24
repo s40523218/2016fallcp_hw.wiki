@@ -14,4 +14,5 @@ W1~w6
 
  網路->設定->顯示進階設定->網路->變更proxy設定->LAN設定->proxy伺服器下面的都打勾->位址打proxy.mde.tw->連接的地方打
 3128
+
 如果電腦裡沒有mini2016fall的資料夾,可以到https://mdecourse.github.io/2016fallcpb裡下載
