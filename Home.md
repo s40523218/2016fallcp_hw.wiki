@@ -18,3 +18,5 @@ W1~W5
 W6
 
 如果電腦裡沒有mini2016fall的資料夾,可以到https://mdecourse.github.io/2016fallcpa/#/裡下載
+
+打程式的時候sep是不要有空格,如果括號中有兩個不同性質的東西需要用逗號隔開
